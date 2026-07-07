@@ -16,4 +16,4 @@ npx skills add Gingiris-1031/gingiris-skills
 clawhub install startup-launch
 ```
 
-MIT-0 licensed · [Gingiris](https://clawhub.ai/user/gingiris) (@WeiYipei)
+MIT-0 licensed · [Gingiris](https://clawhub.ai/gingiris-1031) (@WeiYipei)
